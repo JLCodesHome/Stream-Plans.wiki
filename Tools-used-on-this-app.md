@@ -8,7 +8,7 @@
 * Tkcalendar
 * Pillow
 * Datetime
-*Sqlite3 for database to store schedule, giveaways and content ideas
+* Sqlite3 for database to store schedule, giveaways and content ideas
 
 ## UI Design
 * Figma
