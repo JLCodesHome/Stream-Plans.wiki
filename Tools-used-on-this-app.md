@@ -1,4 +1,3 @@
-# Tools I used on this application
 ## Development Evironment & Editor
 * Visual Studio Code (VS Code)
 * Python 3.x (latest version)
